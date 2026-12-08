@@ -7,6 +7,7 @@ I'm Adrian, a full-stack developer working on AI applications for use inside ent
 
 ## Open source contributor
 
+- [**nsh**](https://github.com/longbridge/nsh): a native UI framework for iOS, Android, macOS, Windows, Linux, and the web, built in Rust
 - [**MailX**](https://github.com/GuqierMcl/MailX): a local-first, cross-platform email client
 - [**bowel**](https://github.com/21stware/bowel): a native mihomo (Clash Meta) client
 - [**VanishMe**](https://github.com/XiNian-dada/VanishMe): a browser privacy-protection extension
